@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>90 Passos para Emagrecer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🔥 90 Passos Para Emagrecer 🔥</h1>
+        <p>Transforme seu corpo e sua saúde com um método simples e prático.</p>
+        <a href="#" class="btn">QUERO EMAGRECER AGORA</a>
+    </header>
+
+    <section class="beneficios">
+        <h2>O que você vai aprender?</h2>
+
+        <div class="card">
+            <h3>🥗 Alimentação</h3>
+            <p>Aprenda a se alimentar melhor sem passar fome.</p>
+        </div>
+
+        <div class="card">
+            <h3>🏃 Exercícios</h3>
+            <p>Rotinas simples para acelerar seus resultados.</p>
+        </div>
+
+        <div class="card">
+            <h3>💪 Motivação</h3>
+            <p>Estratégias para manter o foco e não desistir.</p>
+        </div>
+    </section>
+
+    <section class="sobre">
+        <h2>Por que este eBook?</h2>
+
+        <p>
+            Este guia reúne 90 passos organizados para ajudar você a criar hábitos saudáveis,
+            perder peso de forma sustentável e melhorar sua qualidade de vida.
+        </p>
+
+        <ul>
+            <li>✅ Fácil de seguir</li>
+            <li>✅ Linguagem simples</li>
+            <li>✅ Ideal para iniciantes</li>
+            <li>✅ Acesso imediato</li>
+        </ul>
+    </section>
+
+    <section class="depoimentos">
+        <h2>Resultados Reais</h2>
+
+        <div class="card">
+            <p>"Consegui melhorar minha alimentação e perder peso aos poucos!"</p>
+            <strong>- Cliente</strong>
+        </div>
+
+        <div class="card">
+            <p>"Material simples e muito fácil de aplicar."</p>
+            <strong>- Cliente</strong>
+        </div>
+    </section>
+
+    <section class="cta">
+        <h2>Comece Sua Transformação Hoje</h2>
+        <p>Não adie mais seus objetivos.</p>
+        <a href="#" class="btn">COMPRAR AGORA</a>
+    </section>
+
+</body>
+</html>
